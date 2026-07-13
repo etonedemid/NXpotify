@@ -13,6 +13,7 @@ Enjoy!
 ![NXpotify now-playing screen](screenshot-1.jpg)
 <img width="1280" height="720" alt="2026061714194100-9B58DE145B4A9B8A7451479606CF81B9" src="https://github.com/user-attachments/assets/218ce754-593a-475f-90bd-94ed6028729f" />
 
+[Discord](https://discord.gg/dv28MgtaNn)
 
 If zeroconf discovery does not work on your network, you can generate credentials manually with librespot:
 
