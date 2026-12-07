@@ -15,12 +15,6 @@ Enjoy!
 
 [Discord](https://discord.gg/dv28MgtaNn)
 
-**Support development:**
-
-- USDT (TRC20): `TCJ4HMJF3JHQG66khYTj98Em7v74j3cry9`
-- Bitcoin: `bc1qaeypp2m5h74alrmhyu4zvzf3yyf58k6mcw7868`
-- Monero: `45npN9u6zMFE7xMxfszfWBX2jdDdtZaogcGex4s5D7QDNsGPtbXjtjtXpbx9cnxLaKXC1KzGgckN2fMwrYrw5yqPTG2KiPj`
-
 If zeroconf discovery does not work on your network, you can generate credentials manually with librespot:
 
 ```sh
